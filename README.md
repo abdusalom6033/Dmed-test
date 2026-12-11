@@ -12,7 +12,7 @@ python bot.py
 ```
 
 ## Savollarni kiritish
-`data/questions.json` ni tahrirlang (hozir namuna matnlar turibdi; `python make_placeholder_data.py` qayta yaratadi):
+`python build_questions.py kitob.pdf` ARGOS PDF dan 457 savolni `data/questions.json` ga o‘tkazadi (25 tadan punktlarga bo‘ladi). Qo‘lda tahrirlash ham mumkin:
 ```json
 {"q": "Savol matni", "options": ["A", "B", "C", "D"], "answer": 0}
 ```

@@ -1,4 +1,5 @@
 import asyncio
+import html
 import json
 import os
 import random
@@ -116,6 +117,8 @@ async def study_card(c: CallbackQuery):
         f"{q['q']}\n\n"
         f"✅ <b>To'g'ri javob:</b> {q['options'][q['answer']]}"
     )
+    if q.get("explain"):
+        text += f"\n\n💡 <i>{q['explain']}</i>"
     b = InlineKeyboardBuilder()
     b.button(text="Yodladim", callback_data=f"d:{pid}:{i}")
     b.button(text="Yana takrorlash", callback_data=f"r:{pid}:{i}")
@@ -204,6 +207,8 @@ async def answer(c: CallbackQuery):
     head = "✅ To'g'ri!" if right else "❌ Xato!"
     text = (f"<b>Quiz: {s['pos'] + 1} / {n}</b>\n{bar(s['pos'] + 1, n)}\n\n{q['q']}\n\n{head}\n"
             f"To'g'ri: {s['ok']} · Xato: {len(s['bad'])}")
+    if q.get("explain"):
+        text += f"\n\n💡 <i>{q['explain']}</i>"
     await c.message.edit_text(text, reply_markup=b.as_markup(), parse_mode="HTML")
     await c.answer()
 
