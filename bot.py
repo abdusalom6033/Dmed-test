@@ -171,7 +171,6 @@ async def answer(c: CallbackQuery):
     if not s or s["answered"]:
         return await c.answer()
     s["answered"] = True
-    await storage.set_quiz(c.from_user.id, s)
     k = int(c.data.split(":")[1])
     n = len(s["order"])
     qi = s["order"][s["pos"]]
@@ -181,6 +180,7 @@ async def answer(c: CallbackQuery):
         s["ok"] += 1
     else:
         s["bad"].append(qi + 1)
+    await storage.set_quiz(c.from_user.id, s)
     b = InlineKeyboardBuilder()
     for j, orig in enumerate(s["opts"]):
         mark_ = "✅ " if orig == q["answer"] else ("❌ " if j == k else "")
