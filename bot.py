@@ -1,9 +1,7 @@
 import asyncio
-import html
 import json
 import os
 import random
-import sqlite3
 from pathlib import Path
 
 from aiogram import Bot, Dispatcher, F
@@ -11,29 +9,12 @@ from aiogram.filters import Command
 from aiogram.types import CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, Message
 from aiogram.utils.keyboard import InlineKeyboardBuilder
 
+import storage
+
 BASE = Path(__file__).parent
 DATA = json.loads((BASE / "data" / "questions.json").read_text(encoding="utf-8"))
 PUNKTS = {p["id"]: p for p in DATA["punkts"]}
 LETTERS = "ABCD"
-
-# ---------- progress (SQLite) ----------
-db = sqlite3.connect(BASE / "progress.db")
-db.execute("CREATE TABLE IF NOT EXISTS memo (user_id INTEGER, punkt INTEGER, q INTEGER, PRIMARY KEY (user_id, punkt, q))")
-db.commit()
-
-
-def memorized(uid: int, punkt: int) -> set[int]:
-    rows = db.execute("SELECT q FROM memo WHERE user_id=? AND punkt=?", (uid, punkt)).fetchall()
-    return {r[0] for r in rows}
-
-
-def mark(uid: int, punkt: int, q: int):
-    db.execute("INSERT OR IGNORE INTO memo VALUES (?,?,?)", (uid, punkt, q))
-    db.commit()
-
-
-# ---------- quiz sessions (xotirada) ----------
-quiz: dict[int, dict] = {}
 
 dp = Dispatcher()
 
@@ -85,7 +66,7 @@ async def punkt_menu(c: CallbackQuery):
 async def show_grid(c: CallbackQuery, pid: int):
     p = PUNKTS[pid]
     n = len(p["questions"])
-    done = memorized(c.from_user.id, pid)
+    done = await storage.memorized(c.from_user.id, pid)
     b = InlineKeyboardBuilder()
     for i in range(n):
         b.button(text=("✅" if i in done else str(i + 1)), callback_data=f"s:{pid}:{i}")
@@ -105,13 +86,16 @@ async def grid(c: CallbackQuery):
 
 
 @dp.callback_query(F.data.startswith("s:"))
-async def study_card(c: CallbackQuery):
+async def study_card_cb(c: CallbackQuery):
     _, pid, i = c.data.split(":")
-    pid, i = int(pid), int(i)
+    await study_card(c, int(pid), int(i))
+
+
+async def study_card(c: CallbackQuery, pid: int, i: int):
     p = PUNKTS[pid]
     n = len(p["questions"])
     q = p["questions"][i]
-    done = memorized(c.from_user.id, pid)
+    done = await storage.memorized(c.from_user.id, pid)
     text = (
         f"<b>Yodlash: {i + 1} / {n}</b>\n{bar(len(done), n)}\n\n"
         f"{q['q']}\n\n"
@@ -130,21 +114,20 @@ async def study_card(c: CallbackQuery):
 
 async def next_card(c: CallbackQuery, pid: int, i: int):
     n = len(PUNKTS[pid]["questions"])
-    done = memorized(c.from_user.id, pid)
+    done = await storage.memorized(c.from_user.id, pid)
     if len(done) == n:
         await c.answer("🎉 Hammasi yodlandi!", show_alert=True)
         return await show_grid(c, pid)
     j = (i + 1) % n
     while j in done:
         j = (j + 1) % n
-    c.data = f"s:{pid}:{j}"
-    await study_card(c)
+    await study_card(c, pid, j)
 
 
 @dp.callback_query(F.data.startswith("d:"))
 async def memorised(c: CallbackQuery):
     _, pid, i = c.data.split(":")
-    mark(c.from_user.id, int(pid), int(i))
+    await storage.mark(c.from_user.id, int(pid), int(i))
     await next_card(c, int(pid), int(i))
 
 
@@ -160,19 +143,19 @@ async def quiz_start(c: CallbackQuery):
     pid = int(c.data.split(":")[1])
     order = list(range(len(PUNKTS[pid]["questions"])))
     random.shuffle(order)
-    quiz[c.from_user.id] = {"pid": pid, "order": order, "pos": 0, "ok": 0, "bad": [], "opts": [], "answered": False}
-    await send_question(c)
+    s = {"pid": pid, "order": order, "pos": 0, "ok": 0, "bad": [], "opts": [], "answered": False}
+    await send_question(c, s)
     await c.answer()
 
 
-async def send_question(c: CallbackQuery):
-    s = quiz[c.from_user.id]
+async def send_question(c: CallbackQuery, s: dict):
     n = len(s["order"])
     q = PUNKTS[s["pid"]]["questions"][s["order"][s["pos"]]]
     opts = list(enumerate(q["options"]))
     random.shuffle(opts)
     s["opts"] = [o[0] for o in opts]  # original indekslar, ko'rsatilgan tartibda
     s["answered"] = False
+    await storage.set_quiz(c.from_user.id, s)
     lines = [f"<b>Quiz: {s['pos'] + 1} / {n}</b>", bar(s["pos"], n), "", q["q"], ""]
     b = InlineKeyboardBuilder()
     for k, (_, text) in enumerate(opts):
@@ -184,10 +167,11 @@ async def send_question(c: CallbackQuery):
 
 @dp.callback_query(F.data.startswith("a:"))
 async def answer(c: CallbackQuery):
-    s = quiz.get(c.from_user.id)
+    s = await storage.get_quiz(c.from_user.id)
     if not s or s["answered"]:
         return await c.answer()
     s["answered"] = True
+    await storage.set_quiz(c.from_user.id, s)
     k = int(c.data.split(":")[1])
     n = len(s["order"])
     qi = s["order"][s["pos"]]
@@ -220,12 +204,12 @@ async def noop(c: CallbackQuery):
 
 @dp.callback_query(F.data == "nx")
 async def next_q(c: CallbackQuery):
-    s = quiz.get(c.from_user.id)
+    s = await storage.get_quiz(c.from_user.id)
     if not s:
         return await c.answer("Quiz topilmadi. /start bosing.", show_alert=True)
     s["pos"] += 1
     if s["pos"] < len(s["order"]):
-        await send_question(c)
+        await send_question(c, s)
     else:
         n = len(s["order"])
         pct = round(100 * s["ok"] / n)

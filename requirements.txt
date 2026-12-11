@@ -1,4 +1,2 @@
 aiogram>=3.4,<4
-pymupdf
-pymupdf4llm
-pymupdf_layout
+fastapi
