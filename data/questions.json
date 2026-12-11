@@ -1,0 +1,4356 @@
+{
+  "punkts": [
+    {
+      "id": 1,
+      "title": "1-punkt",
+      "questions": [
+        {
+          "q": "[1-punkt, 1-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 2-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 3-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 4-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 5-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 6-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 7-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 8-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 9-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 10-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 11-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 12-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 13-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 14-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 15-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 16-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 17-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 18-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 19-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 20-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 21-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 22-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 23-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 24-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[1-punkt, 25-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "2-punkt",
+      "questions": [
+        {
+          "q": "[2-punkt, 1-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 2-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 3-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 4-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 5-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 6-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 7-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 8-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 9-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 10-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 11-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 12-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 13-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 14-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 15-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 16-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 17-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 18-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 19-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 20-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 21-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 22-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 23-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 24-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[2-punkt, 25-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "3-punkt",
+      "questions": [
+        {
+          "q": "[3-punkt, 1-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 2-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 3-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 4-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 5-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 6-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 7-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 8-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 9-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 10-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 11-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 12-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 13-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 14-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 15-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 16-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 17-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 18-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 19-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 20-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 21-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 22-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 23-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 24-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[3-punkt, 25-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "4-punkt",
+      "questions": [
+        {
+          "q": "[4-punkt, 1-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 2-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 3-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 4-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 5-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 6-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 7-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 8-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 9-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 10-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 11-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 12-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 13-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 14-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 15-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 16-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 17-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 18-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 19-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 20-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 21-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 22-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 23-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 24-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[4-punkt, 25-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "5-punkt",
+      "questions": [
+        {
+          "q": "[5-punkt, 1-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 2-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 3-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 4-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 5-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 6-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 7-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 8-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 9-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 10-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 11-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 12-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 13-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 14-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 15-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 16-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 17-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 18-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 19-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 20-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 21-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 22-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 23-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 24-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[5-punkt, 25-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "6-punkt",
+      "questions": [
+        {
+          "q": "[6-punkt, 1-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 2-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 3-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 4-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 5-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 6-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 7-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 8-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 9-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 10-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 11-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 12-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 13-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 14-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 15-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 16-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 17-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 18-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 19-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 20-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 21-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 22-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 23-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 24-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[6-punkt, 25-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "7-punkt",
+      "questions": [
+        {
+          "q": "[7-punkt, 1-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 2-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 3-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 4-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 5-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 6-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 7-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 8-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 9-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 10-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 11-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 12-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 13-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 14-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 15-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 16-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 17-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 18-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 19-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 20-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 21-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 22-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 23-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 24-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[7-punkt, 25-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "8-punkt",
+      "questions": [
+        {
+          "q": "[8-punkt, 1-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 2-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 3-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 4-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 5-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 6-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 7-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 8-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 9-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 10-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 11-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 12-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 13-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 14-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 15-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 16-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 17-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 18-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 19-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 20-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 21-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 22-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 23-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 24-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[8-punkt, 25-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "9-punkt",
+      "questions": [
+        {
+          "q": "[9-punkt, 1-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 2-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 3-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 4-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 5-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 6-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 7-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 8-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 9-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 10-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 11-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 12-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 13-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 14-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 15-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 16-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 17-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 18-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 19-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 20-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 21-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 22-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 23-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 24-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[9-punkt, 25-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "10-punkt",
+      "questions": [
+        {
+          "q": "[10-punkt, 1-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 2-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 3-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 4-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 5-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 6-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 7-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 8-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 9-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 10-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 11-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 12-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 13-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 14-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 15-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 16-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 17-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 18-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 19-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 20-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 21-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 22-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 23-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 24-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[10-punkt, 25-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "11-punkt",
+      "questions": [
+        {
+          "q": "[11-punkt, 1-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 2-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 3-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 4-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 5-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 6-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 7-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 8-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 9-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 10-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 11-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 12-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 13-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 14-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 15-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 16-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 17-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 18-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 19-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 20-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 21-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 22-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 23-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 24-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[11-punkt, 25-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "12-punkt",
+      "questions": [
+        {
+          "q": "[12-punkt, 1-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 2-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 3-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 4-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 5-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 6-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 7-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 8-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 9-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 10-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 11-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 12-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 13-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 14-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 15-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 16-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 17-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 18-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 19-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 20-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 21-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 22-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 23-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 24-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[12-punkt, 25-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "13-punkt",
+      "questions": [
+        {
+          "q": "[13-punkt, 1-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 2-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 3-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 4-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 5-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 6-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 7-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 8-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 9-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 10-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 11-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 12-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 13-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 14-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 15-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 16-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 17-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 18-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 19-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 20-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 21-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 22-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 23-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 24-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[13-punkt, 25-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "14-punkt",
+      "questions": [
+        {
+          "q": "[14-punkt, 1-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 2-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 3-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 4-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 5-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 6-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 7-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 8-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 9-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 10-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 11-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 12-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 13-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 14-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 15-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 16-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 17-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 18-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 19-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 20-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 21-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 22-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 23-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 24-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[14-punkt, 25-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "15-punkt",
+      "questions": [
+        {
+          "q": "[15-punkt, 1-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 2-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 3-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 4-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 5-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 6-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 7-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 8-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 9-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 10-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 11-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 12-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 13-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 14-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 15-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 16-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 17-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 18-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 19-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 20-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 21-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 22-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 23-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 24-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[15-punkt, 25-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "16-punkt",
+      "questions": [
+        {
+          "q": "[16-punkt, 1-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 2-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 3-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 4-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 5-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 6-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 7-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 8-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 9-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 10-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 11-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 12-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 13-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 14-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 15-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 16-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 17-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 18-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 19-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 20-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 21-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 22-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 23-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 24-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[16-punkt, 25-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "17-punkt",
+      "questions": [
+        {
+          "q": "[17-punkt, 1-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 2-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 3-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 4-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 5-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 6-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 7-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 8-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 9-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 10-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 11-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 12-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 13-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 14-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 15-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 16-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 17-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 18-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 19-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 20-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 21-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 22-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 23-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 24-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "[17-punkt, 25-savol matni]",
+          "options": [
+            "[to'g'ri variant]",
+            "[variant]",
+            "[variant]",
+            "[variant]"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
