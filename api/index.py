@@ -15,13 +15,13 @@ app = FastAPI()
 SECRET = os.getenv("WEBHOOK_SECRET", "")
 
 
-@app.get("/")
-async def health():
+@app.get("/{path:path}")
+async def health(path: str = ""):
     return {"ok": True}
 
 
-@app.post("/api/webhook")
-async def webhook(request: Request):
+@app.post("/{path:path}")
+async def webhook(request: Request, path: str = ""):
     if SECRET and request.headers.get("x-telegram-bot-api-secret-token") != SECRET:
         raise HTTPException(status_code=403)
     bot = Bot(os.environ["BOT_TOKEN"])
