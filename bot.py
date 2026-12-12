@@ -1,4 +1,5 @@
 import asyncio
+import html
 import json
 import os
 import random
@@ -98,11 +99,11 @@ async def study_card(c: CallbackQuery, pid: int, i: int):
     done = await storage.memorized(c.from_user.id, pid)
     text = (
         f"<b>Yodlash: {i + 1} / {n}</b>\n{bar(len(done), n)}\n\n"
-        f"{q['q']}\n\n"
-        f"✅ <b>To'g'ri javob:</b> {q['options'][q['answer']]}"
+        f"{html.escape(q['q'])}\n\n"
+        f"✅ <b>To'g'ri javob:</b> {html.escape(q['options'][q['answer']])}"
     )
     if q.get("explain"):
-        text += f"\n\n💡 <i>{q['explain']}</i>"
+        text += f"\n\n💡 <i>{html.escape(q['explain'])}</i>"
     b = InlineKeyboardBuilder()
     b.button(text="Yodladim", callback_data=f"d:{pid}:{i}")
     b.button(text="Yana takrorlash", callback_data=f"r:{pid}:{i}")
@@ -156,7 +157,7 @@ async def send_question(c: CallbackQuery, s: dict):
     s["opts"] = [o[0] for o in opts]  # original indekslar, ko'rsatilgan tartibda
     s["answered"] = False
     await storage.set_quiz(c.from_user.id, s)
-    lines = [f"<b>Quiz: {s['pos'] + 1} / {n}</b>", bar(s["pos"], n), "", q["q"], ""]
+    lines = [f"<b>Quiz: {s['pos'] + 1} / {n}</b>", bar(s["pos"], n), "", html.escape(q["q"]), ""]
     b = InlineKeyboardBuilder()
     for k, (_, text) in enumerate(opts):
         b.button(text=f"{LETTERS[k]}) {text}", callback_data=f"a:{k}")
@@ -189,10 +190,10 @@ async def answer(c: CallbackQuery):
     last = s["pos"] + 1 >= n
     b.row(InlineKeyboardButton(text="Natijani ko'rish" if last else "Keyingi savol", callback_data="nx"))
     head = "✅ To'g'ri!" if right else "❌ Xato!"
-    text = (f"<b>Quiz: {s['pos'] + 1} / {n}</b>\n{bar(s['pos'] + 1, n)}\n\n{q['q']}\n\n{head}\n"
+    text = (f"<b>Quiz: {s['pos'] + 1} / {n}</b>\n{bar(s['pos'] + 1, n)}\n\n{html.escape(q['q'])}\n\n{head}\n"
             f"To'g'ri: {s['ok']} · Xato: {len(s['bad'])}")
     if q.get("explain"):
-        text += f"\n\n💡 <i>{q['explain']}</i>"
+        text += f"\n\n💡 <i>{html.escape(q['explain'])}</i>"
     await c.message.edit_text(text, reply_markup=b.as_markup(), parse_mode="HTML")
     await c.answer()
 
